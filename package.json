@@ -1,0 +1,36 @@
+{
+  "name": "devil-launcher-pro",
+  "version": "1.0.0",
+  "description": "DEVIL LAUNCHER PRO",
+  "author": "DEVIL LAUNCHER PRO",
+  "main": "electron/main.js",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build && electron-builder --win"
+  },
+
+  "build": {
+    "appId": "com.devillauncher.pro",
+    "productName": "DEVIL LAUNCHER PRO",
+    "directories": {
+      "output": "dist-electron"
+    },
+    "files": [
+      "dist/**/*",
+      "electron/**/*",
+      "package.json"
+    ],
+    "win": {
+      "target": [
+        "nsis"
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true
+    }
+  },
+  "dependencies": {
+    "minecraft-launcher-core": "^3.18.2"
+  }
+}

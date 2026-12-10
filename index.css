@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background: radial-gradient(circle at top right, #1f080d 0%, #120608 40%, #0A0A0D 100%);
+  color: #ffffff;
+  font-family: 'Inter', 'Segoe UI', sans-serif;
+  user-select: none;
+  overflow: hidden;
+}
+
+.drag-region {
+  -webkit-app-region: drag;
+}
+
+.no-drag {
+  -webkit-app-region: no-drag;
+}
+
+.glass-card {
+  background: rgba(18, 10, 14, 0.72);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(225, 29, 72, 0.28);
+}
+
+.crimson-gradient {
+  background: linear-gradient(135deg, #E11D48 0%, #991B1B 100%);
+}
